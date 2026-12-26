@@ -1,0 +1,3 @@
+0 Holey
+1 Layered
+2 Multicolor
