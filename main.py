@@ -39,5 +39,11 @@ for idx in range(len(class_names)):
             if index == idx:
                 correct_guesses[idx] += 1
 
+total_guessed = 0
+total_correct = 0
 for idx in range(len(class_names)):
     print(class_names[idx][2:-1] + " "  + format(correct_guesses[idx]/images_guessed[idx]*100))
+    total_guessed += images_guessed[idx]
+    total_correct += correct_guesses[idx]
+print("Total " + format(total_correct/total_guessed*100))
+    
