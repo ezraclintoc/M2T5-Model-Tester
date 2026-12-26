@@ -40,4 +40,4 @@ for idx in range(len(class_names)):
                 correct_guesses[idx] += 1
 
 for idx in range(len(class_names)):
-    print(correct_guesses[idx]/images_guessed[idx]*100)
+    print(class_names[idx][2:-1] + " "  + format(correct_guesses[idx]/images_guessed[idx]*100))
